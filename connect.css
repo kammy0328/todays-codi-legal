@@ -1,0 +1,35 @@
+/* AI 연결(로그인·허용) 화면. 글꼴은 나눔스퀘어라운드에서 이 화면에 쓰는 글자만 남긴 것(tools/subset-fonts.sh). */
+@font-face { font-family: "CodiRound"; src: url("fonts/codi-round-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "CodiRound"; src: url("fonts/codi-round-800.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: #F7F2EB; color: #3E342D; word-break: keep-all; overflow-wrap: anywhere; -webkit-font-smoothing: antialiased; font-family: "CodiRound", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; }
+main { max-width: 438px; min-height: 100vh; min-height: 100dvh; margin: 0 auto; padding: 48px 24px 28px; display: flex; flex-direction: column; }
+section { flex: 1; display: flex; flex-direction: column; }
+.logo { display: block; flex: none; border-radius: 14px; }
+h1 { margin: 20px 0 0; font-size: 26px; line-height: 1.35; font-weight: 800; }
+h2 { margin: 0; font-size: 14px; font-weight: 800; }
+b { font-weight: 800; }
+.lead { margin: 12px 0 0; font-size: 15.5px; line-height: 1.6; color: #5A4E45; }
+.account { margin: 8px 0 0; font-size: 14px; color: #6A5D53; }
+.buttons { margin-top: 28px; display: flex; flex-direction: column; gap: 10px; }
+.buttons.bottom { margin-top: auto; padding-top: 20px; gap: 6px; }
+.btn { width: 100%; min-height: 52px; border: 0; border-radius: 26px; display: flex; align-items: center; justify-content: center; gap: 8px; font-family: inherit; font-size: 16.5px; font-weight: 800; background: #3E342D; color: #FFF; cursor: pointer; }
+.btn.apple { background: #000; }
+.btn.outline { background: #FFF; color: #3E342D; border: 1px solid #DDD3C6; }
+.btn.plain { background: none; color: #5A4E45; }
+.btn:disabled { opacity: .5; cursor: default; }
+.btn:focus-visible, a:focus-visible { outline: 3px solid #C8642A; outline-offset: 2px; }
+.note { margin: 20px 0; background: #EFE6DA; border-radius: 18px; padding: 14px 16px; font-size: 14px; line-height: 1.55; color: #5A4E45; }
+.note b { color: #3E342D; }
+.error { margin: 14px 4px 0; font-size: 14px; line-height: 1.5; color: #B23A24; }
+.foot { margin-top: auto; min-height: 44px; display: flex; align-items: center; justify-content: center; font-size: 13.5px; color: #6A5D53; }
+.card { margin-top: 18px; background: #FFF; border-radius: 22px; padding: 16px; }
+.card ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.card li { position: relative; padding-left: 28px; font-size: 15px; line-height: 1.45; }
+.card li::before { content: ""; position: absolute; left: 0; top: 2px; width: 18px; height: 18px; background: center / contain no-repeat; }
+.yes li::before { background-image: url("img/yes.svg"); }
+.no li::before { background-image: url("img/no.svg"); }
+.split { margin-top: 16px; padding-top: 14px; border-top: 1px solid #F1EAE0; }
+.small { margin: 14px 4px 0; font-size: 13px; line-height: 1.5; color: #6A5D53; }
